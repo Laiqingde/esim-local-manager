@@ -4,6 +4,17 @@
 绕过三星国行 LPA 的区域限制，直接通过 modem 的 APDU 通道向 eUICC 芯片写入境外 eSIM profile。
 机主确认设备为本人所有、eSIM 为本人所有，属正当使用，非破解。
 
+## [2.1] — 2026-12-01
+
+### 新增
+- App 页面底部新增「关于」：项目简介（限制原理、做法、重启即还原、仅供机主自用）和开发者署名「项目开发：Sl11p <renzhengfei@msn.com>」。版本号 2.1（versionCode 3）。已在 SM-F9760 上安装并截图核对。
+
+### 修改
+- 本仓库 2026-11-19 记录中的一个完整 eSIM ICCID 改为只保留末 4 位（…7716）。注意：旧提交历史中仍可查到，需改写历史才能彻底移除，未做。
+
+### 其他
+- 同一台手机上的「国行不开代理保持 FCM 推送」工作拆分为独立项目 [fcm-keeper](https://github.com/Laiqingde/fcm-keeper)；该部分的排查与开发记录随项目迁出。
+
 ## [Unreleased] — 2026-11-19
 
 ### 结论（排查得到的事实）
@@ -112,7 +123,7 @@
   其余 header 照传且不重复加 Content-Type。
 - 复测：用新码 LPA:1$rsp-eu.simlessly.com$13253D75... 下载，四步握手
   (initiate/authenticate/getBPP/loadBPP) 全 Executed-Success，
-  **结果 success，新 profile ESIM_ACCESS_CARRIER(ICCID 8932042000024917716) 已写入**，
+  **结果 success，新 profile ESIM_ACCESS_CARRIER(ICCID …7716) 已写入**，
   列表三张、剩余空间 797→775KB。App 端到端闭环验证通过。
 
 ### 诊断增强

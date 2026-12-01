@@ -64,5 +64,27 @@
             android:paddingTop="24dp"
             android:textSize="12sp"
             android:text="说明\n\n• 需要 root（Magisk / KernelSU / APatch）。\n\n• 开关打开后：以 root 临时修改设备区域标识（sales_code / countryiso_code，纯国行还含 carrierid），并重启系统设置进程。之后系统原生「添加 eSIM」即可添加境外运营商 eSIM，且「最多 2 张」数量上限解除为 20 张。\n\n• 全部为运行时修改，重启手机自动还原，不写系统分区、不动 Bootloader。想恢复随时关掉开关。\n\n• 添加境外 eSIM 的下载过程由系统原生 LPA 完成，新卡自动出现在 SIM 管理器中。\n\n原理：三星国行限制在 LPA 应用层按设备区域属性判断，本工具临时改这些属性即可解除，芯片层无限制。" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="28dp"
+            android:paddingBottom="6dp"
+            android:text="关于"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="13sp"
+            android:lineSpacingExtra="3dp"
+            android:text="项目简介\n\n三星国行机（CSC 为 CHC/CHN 等）的系统 LPA 会按设备区域拒绝添加境外运营商的 eSIM，并把 eSIM 数量限制为 2 张。这个限制只在应用层判断，eUICC 芯片本身没有限制。\n\n本工具在 root 下以运行时方式临时修改相关区域属性，让系统原生「添加 eSIM」流程可以下载境外 eSIM，数量上限放宽到 20 张。不写系统分区、不动 Bootloader，重启即还原。\n\n仅供机主在自有设备上使用自己合法取得的 eSIM。" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="12dp"
+            android:textSize="13sp"
+            android:textIsSelectable="true"
+            android:text="项目开发：Sl11p &lt;renzhengfei@msn.com&gt;" />
     </LinearLayout>
 </ScrollView>

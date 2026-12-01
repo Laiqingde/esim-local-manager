@@ -52,6 +52,14 @@ cd esim-app && ./gradlew :app:assembleRelease
 - 需要 root：Magisk / KernelSU / APatch。
 - 方案二额外要求：高通平台 + arm64、modem 在 QRTR 暴露 UIM 服务。
 
+## 相关项目
+
+- [fcm-keeper](https://github.com/Laiqingde/fcm-keeper)：让国行三星手机不开代理也能及时收到 Google 推送（FCM），附带推送监控 App。
+
+## 开发者
+
+项目开发：Sl11p &lt;renzhengfei@msn.com&gt;
+
 ## 致谢
 
 - [lpac](https://github.com/estkme-group/lpac) —— 方案二的 eUICC 操作内核。
